@@ -1,0 +1,36 @@
+SAFETY PROCEDURE - VALVE V-301
+==============================
+
+Document ID: SOP-V-301-REV3
+Effective Date: 2023-06-01
+Equipment: V-301 (Control Valve)
+Location: Process Line B
+
+Purpose:
+This procedure outlines the safe operation and maintenance of control valve V-301.
+
+Safety Precautions:
+1. Always lock out/tag out before maintenance
+2. Verify pressure is at zero before opening
+3. Use appropriate PPE: safety glasses, gloves, hard hat
+4. Have emergency shutdown procedure available
+
+Operating Procedure:
+1. Verify upstream and downstream valve positions
+2. Check control signal from DCS
+3. Monitor valve position indicator
+4. Record operating parameters in logbook
+
+Maintenance Procedure:
+1. Isolate valve per lockout procedure
+2. Drain line if applicable
+3. Inspect valve seat and seal
+4. Replace worn components
+5. Pressure test before returning to service
+
+References:
+- API Standard 6D
+- ASME B16.34
+
+Approved By: Safety Manager
+Review Date: 2024-06-01

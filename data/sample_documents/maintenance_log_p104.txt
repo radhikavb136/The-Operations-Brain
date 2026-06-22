@@ -1,0 +1,41 @@
+MAINTENANCE LOG - PUMP P-104
+================================
+
+Date: 2024-01-15
+Equipment: P-104 (Centrifugal Pump)
+Location: Feed Pump Station A
+Technician: John Smith
+
+Issue: Pump P-104 experienced unexpected shutdown during normal operation.
+Symptoms: Vibration detected, seal failure observed.
+Action Taken: Emergency shutdown, seal replacement scheduled.
+Root Cause: NOT DOCUMENTED
+Status: Pending investigation
+
+---
+
+Date: 2024-03-20
+Equipment: P-104 (Centrifugal Pump)
+Location: Feed Pump Station A
+Technician: John Smith
+
+Issue: Recurring seal failure on P-104.
+Symptoms: Same as previous incident - vibration and seal leakage.
+Action Taken: Seal replaced again, vibration analysis performed.
+Root Cause: NOT DOCUMENTED
+Status: Under investigation
+
+---
+
+Date: 2024-06-10
+Equipment: P-104 (Centrifugal Pump)
+Location: Feed Pump Station A
+Technician: Jane Doe
+
+Issue: Third seal failure on P-104 this year.
+Symptoms: Vibration, seal leakage, reduced flow rate.
+Action Taken: Pump taken offline for comprehensive inspection.
+Root Cause: NOT DOCUMENTED
+Status: Awaiting senior engineer review
+
+Note: This is the third failure of P-104 in 2024. Pattern suggests underlying issue not addressed in previous repairs.

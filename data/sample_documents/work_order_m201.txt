@@ -1,0 +1,26 @@
+WORK ORDER #WO-2024-0456
+========================
+
+Date: 2024-04-22
+Equipment: M-201 (Motor - 500HP)
+Location: Main Compressor Station
+Requested By: Operations Team
+Priority: HIGH
+
+Description:
+Motor M-201 showing signs of overheating during peak load conditions. Temperature readings 15°C above normal operating range.
+
+Required Actions:
+1. Inspect cooling system
+2. Check bearing condition
+3. Verify electrical connections
+4. Perform thermal imaging
+5. Document standard operating procedure for M-201 maintenance
+
+Reference: Procedure SOP-M-201 should be followed for this maintenance activity.
+
+Note: No documented procedure found for M-201. Technician to proceed with best practices and document process for future reference.
+
+Completed By: Robert Johnson
+Completion Date: 2024-04-25
+Status: COMPLETED

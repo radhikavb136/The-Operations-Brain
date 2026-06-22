@@ -1,0 +1,32 @@
+ANNUAL INSPECTION REPORT
+=========================
+
+Plant: Steel Plant Unit 2
+Inspection Date: 2024-03-15
+Inspector: Michael Brown
+
+Equipment Inspected:
+- P-104: Centrifugal Pump - Condition: FAIR (3 failures in 2024)
+- M-201: 500HP Motor - Condition: GOOD
+- V-301: Control Valve - Condition: EXCELLENT
+- P-205: Transfer Pump - Condition: GOOD
+- V-402: Relief Valve - Condition: FAIR (minor leak detected)
+
+Key Findings:
+1. Pump P-104 requires root cause analysis for recurring seal failures
+2. Relief valve V-402 showing signs of wear - recommend replacement
+3. No documented procedures for M-201 maintenance - gap identified
+4. Personnel John Smith and Jane Doe have extensive knowledge of P-104 issues
+
+Recommendations:
+1. Conduct formal root cause analysis for P-104 failures
+2. Develop and document M-201 maintenance procedure
+3. Schedule V-402 replacement within 30 days
+4. Capture knowledge from senior technicians before retirement
+
+Regulatory Compliance:
+- API standards maintained
+- ASME code compliance verified
+- Safety audit passed
+
+Next Inspection: 2025-03-15
